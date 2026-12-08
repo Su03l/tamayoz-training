@@ -1093,29 +1093,20 @@
                   <text x="476" y="445" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">؟</text>
                 </g>
 
-                <!-- YES branch -> Approved -->
-                <path class="fc-connector" d="M 446 439 H 398" marker-end="url(#arrowGreen)" />
-                <rect x="403" y="415" width="38" height="20" rx="10" fill="rgba(114,165,70,0.14)" />
-                <text x="422" y="429" fill="#72a546" font-size="11.5" font-weight="700" text-anchor="middle">نعم</text>
-
-                <!-- Approved Node -->
-                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
-                  <rect class="fc-node-box" x="282" y="406" width="110" height="66" rx="12" />
-                  <text class="fc-node-title" x="337" y="444">تم الاعتماد</text>
-                </g>
-
-                <!-- Arrow Approved -> Review Results -->
-                <path class="fc-connector" d="M 282 439 H 258" marker-end="url(#arrowGreen)" />
+                <!-- YES branch -> Review Results -->
+                <path class="fc-connector" d="M 446 439 H 376" marker-end="url(#arrowGreen)" />
+                <rect x="392" y="415" width="38" height="20" rx="10" fill="rgba(114,165,70,0.14)" />
+                <text x="411" y="429" fill="#72a546" font-size="11.5" font-weight="700" text-anchor="middle">نعم</text>
 
                 <!-- Review Results Node -->
                 <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
-                  <rect class="fc-node-box" x="106" y="406" width="146" height="66" rx="12" />
-                  <text class="fc-node-title" x="179" y="435">مراجعة تقرير</text>
-                  <text class="fc-node-title" x="179" y="455">النتائج</text>
+                  <rect class="fc-node-box" x="206" y="406" width="164" height="66" rx="12" />
+                  <text class="fc-node-title" x="288" y="435">مراجعة تقرير</text>
+                  <text class="fc-node-title" x="288" y="455">النتائج</text>
                 </g>
 
                 <!-- Arrow Review -> End -->
-                <path class="fc-connector" d="M 106 439 H 70" marker-end="url(#arrowGreen)" />
+                <path class="fc-connector" d="M 206 439 H 70" marker-end="url(#arrowGreen)" />
 
                 <!-- End Terminal -->
                 <g>
