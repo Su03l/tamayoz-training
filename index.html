@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <!-- =========================================
+       SECTION: Document Metadata
+       ========================================= -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ورشة عمل تدريب — نظام تميز | SIDF</title>
+
+  <!-- =========================================
+       SECTION: Fonts & Stylesheets
+       ========================================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="deck" id="deck">
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <!-- =========================================
+         SECTION: Main Content
+         ========================================= -->
+    <main class="slide-stage" id="slideStage" aria-live="polite">
+      <!-- =========================================
+           SLIDE 1: Cover
+           ========================================= -->
+      <section class="slide slide--cover active" data-slide="1" data-title="ورشة عمل تدريب — نظام تميز">
+        <header class="slide-header">
+          <div class="sidf-brand" aria-label="صندوق التنمية الصناعية السعودي SIDF">
+            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+            <div class="sidf-brand-svg">
+              <div class="sidf-wordmark">
+                <span class="sidf-wordmark-en">SIDF</span>
+                <span class="sidf-wordmark-ar">صندوق التنمية الصناعية السعودي</span>
+              </div>
+              <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                  stroke-linejoin="round" />
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                  stroke-linejoin="round" opacity="0.88" />
+              </svg>
+            </div>
+          </div>
+        </header>
+
+        <div class="slide-body">
+          <div class="hero-wrap">
+            <p class="hero-kicker">ورشة عمل تدريب</p>
+            <h1 class="hero-title">نظام تميز</h1>
+            <div class="hero-accent-line" aria-hidden="true"></div>
+            <div class="hero-actions">
+              <button class="btn-primary" onclick="goToSlide(2)">
+                <span>ابدأ العرض</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                  <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SLIDE 2: Agenda (محاور الورشة)
+           ========================================= -->
+      <section class="slide" data-slide="2" data-title="محاور الورشة">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="slide-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                <rect x="14" y="14" width="7" height="7" rx="1.5" />
+              </svg>
+            </span>
+            <h2 class="slide-heading">محاور الورشة</h2>
+          </div>
+          <div class="sidf-brand">
+            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+            <div class="sidf-brand-svg">
+              <div class="sidf-wordmark"><span class="sidf-wordmark-en">SIDF</span><span class="sidf-wordmark-ar">صندوق
+                  التنمية الصناعية السعودي</span></div>
+              <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                  stroke-linejoin="round" />
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                  stroke-linejoin="round" opacity="0.88" />
+              </svg>
+            </div>
+          </div>
+        </header>
+
+        <div class="slide-body">
+          <div class="agenda-wrap">
+            <div class="agenda-intro">
+              <p class="agenda-intro-text">اختر أي محور للانتقال المباشر إلى تفاصيله داخل العرض التفاعلي</p>
+              <span class="agenda-count-pill">7 محاور رئيسية</span>
+            </div>
+
+            <div class="agenda-grid">
+              <a class="agenda-link" href="#slide-3" onclick="event.preventDefault(); goToSlide(3);">
+                <article class="agenda-card" data-num="01">
+                  <header>
+                    <span class="agenda-icon-box" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <polygon
+                          points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                      </svg>
+                    </span>
+                    <span class="agenda-num-pill">01</span>
+                  </header>
+                  <h3>ما هو نظام تميز</h3>
+                  <p>نظرة شاملة على المنصة الرقمية الموحدة وبيئة إدارة التميز المؤسسي</p>
+                  <footer>
+                    <span>استعراض المحور</span>
+                    <span class="agenda-arrow" aria-hidden="true">←</span>
+                  </footer>
+                </article>
+              </a>
+
+              <a class="agenda-link" href="#slide-4" onclick="event.preventDefault(); goToSlide(4);">
+                <article class="agenda-card" data-num="02">
+                  <header>
+                    <span class="agenda-icon-box" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="9" />
+                        <circle cx="12" cy="12" r="5" />
+                        <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+                      </svg>
+                    </span>
+                    <span class="agenda-num-pill">02</span>
+                  </header>
+                  <h3>أهداف النظام</h3>
+                  <p>الأتمتة الكاملة، توحيد أسلوب العمل، الشفافية ودعم صنع القرار</p>
+                  <footer>
+                    <span>استعراض المحور</span>
+                    <span class="agenda-arrow" aria-hidden="true">←</span>
+                  </footer>
+                </article>
+              </a>
+
+              <a class="agenda-link" href="#slide-5" onclick="event.preventDefault(); goToSlide(5);">
+                <article class="agenda-card" data-num="03">
+                  <header>
+                    <span class="agenda-icon-box" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                        <polyline points="21 3 21 9 15 9" />
+                      </svg>
+                    </span>
+                    <span class="agenda-num-pill">03</span>
+                  </header>
+                  <h3>دورة التميز المؤسسي</h3>
+                  <p>المسار المتكامل من 7 مراحل لمتطلبات جائزة الملك عبدالعزيز للجودة</p>
+                  <footer>
+                    <span>استعراض المحور</span>
+                    <span class="agenda-arrow" aria-hidden="true">←</span>
+                  </footer>
+                </article>
+              </a>
+
+              <a class="agenda-link" href="#slide-6" onclick="event.preventDefault(); goToSlide(6);">
+                <article class="agenda-card" data-num="04">
+                  <header>
+                    <span class="agenda-icon-box" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                      </svg>
+                    </span>
+                    <span class="agenda-num-pill">04</span>
+                  </header>
+                  <h3>سير العمل للسفير</h3>
+                  <p>ملخص مسار العمل الموحّد للسفير من التهيئة وحتى اعتماد المخرجات</p>
+                  <footer>
+                    <span>استعراض المحور</span>
+                    <span class="agenda-arrow" aria-hidden="true">←</span>
+                  </footer>
+                </article>
+              </a>
+
+              <a class="agenda-link" href="#slide-7" onclick="event.preventDefault(); goToSlide(7);">
+                <article class="agenda-card" data-num="05">
+                  <header>
+                    <span class="agenda-icon-box" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <rect x="3" y="3" width="6" height="6" rx="1.5" />
+                        <rect x="15" y="3" width="6" height="6" rx="1.5" />
+                        <rect x="9" y="15" width="6" height="6" rx="1.5" />
+                        <path d="M6 9v3a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9M12 14v1" />
+                      </svg>
+                    </span>
+                    <span class="agenda-num-pill">05</span>
+                  </header>
+                  <h3>الخطوات التفصيلية للسفير</h3>
+                  <p>مخطط المسارات التفصيلي بين الأخصائي وسفير النقطة وسفير المحور</p>
+                  <footer>
+                    <span>استعراض المحور</span>
+                    <span class="agenda-arrow" aria-hidden="true">←</span>
+                  </footer>
+                </article>
+              </a>
+
+              <a class="agenda-link" href="#slide-8" onclick="event.preventDefault(); goToSlide(8);">
+                <article class="agenda-card" data-num="06">
+                  <header>
+                    <span class="agenda-icon-box" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" />
+                        <line x1="16" y1="2" x2="16" y2="6" />
+                        <line x1="8" y1="2" x2="8" y2="6" />
+                        <line x1="3" y1="10" x2="21" y2="10" />
+                      </svg>
+                    </span>
+                    <span class="agenda-num-pill">06</span>
+                  </header>
+                  <h3>خطة التدريب</h3>
+                  <p>جدول الورش التدريبية، الأيام، التواريخ، الأوقات ومقر الانعقاد</p>
+                  <footer>
+                    <span>استعراض المحور</span>
+                    <span class="agenda-arrow" aria-hidden="true">←</span>
+                  </footer>
+                </article>
+              </a>
+
+              <a class="agenda-link" href="#slide-9" onclick="event.preventDefault(); goToSlide(9);">
+                <article class="agenda-card" data-num="07" data-accent="charcoal">
+                  <header>
+                    <span class="agenda-icon-box" aria-hidden="true">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <rect x="2" y="3" width="20" height="14" rx="2" />
+                        <polygon points="10 7.5 15 10 10 12.5 10 7.5" fill="currentColor" />
+                        <line x1="8" y1="21" x2="16" y2="21" />
+                        <line x1="12" y1="17" x2="12" y2="21" />
+                      </svg>
+                    </span>
+                    <span class="agenda-num-pill">07</span>
+                  </header>
+                  <h3>عرض مباشر للنظام</h3>
+                  <p>استعراض عملي وتفاعلي لواجهة الدخول والعمل داخل منصة تميز</p>
+                  <footer>
+                    <span>استعراض المحور</span>
+                    <span class="agenda-arrow" aria-hidden="true">←</span>
+                  </footer>
+                </article>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SLIDE 3: What is Tamayoz (ما هو نظام تميز)
+           ========================================= -->
+      <section class="slide" data-slide="3" data-title="ما هو نظام تميز">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="slide-badge">01</span>
+            <h2 class="slide-heading">ما هو نظام تميز</h2>
+          </div>
+          <div class="sidf-brand">
+            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+            <div class="sidf-brand-svg">
+              <div class="sidf-wordmark"><span class="sidf-wordmark-en">SIDF</span><span class="sidf-wordmark-ar">صندوق
+                  التنمية الصناعية السعودي</span></div>
+              <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                  stroke-linejoin="round" />
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                  stroke-linejoin="round" opacity="0.88" />
+              </svg>
+            </div>
+          </div>
+        </header>
+
+        <div class="slide-body">
+          <div class="about-grid">
+            <div class="about-main-card">
+              <p class="about-lead">
+                يعد <span>نظام تميز (Tamayoz)</span> منصة إلكترونية متكاملة لإدارة التميز المؤسسي والجودة والتحسين
+                المستمر وإدارة المؤشرات.
+              </p>
+              <p class="about-text">
+                يوفر النظام بيئة رقمية موحدة تغطي دورة التميز المؤسسي بالكامل، بدايةً من تخطيط المستهدفات الاستراتيجية،
+                ونمذجة الممكنات والنتائج، وربط النقاط الاسترشادية بالإدارات، وإدارة الشواهد والتقييم، وصولاً إلى إعداد
+                التقارير التحليلية ولوحات المتابعة وإدارة مشاريع التحسين المستمر. ويدعم النظام مسارات عمل مرنة وصلاحيات
+                متعددة، لتسهيل تطبيق الحوكمة والشفافية.
+              </p>
+            </div>
+
+            <div class="pillars-grid">
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 3" />
+                  </svg>
+                </div>
+                <h3>تخطيط المستهدفات</h3>
+                <p>ربط الأهداف الاستراتيجية ونمذجة الممكنات والنتائج والنقاط الاسترشادية.</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <path d="M9 15l2 2 4-4" />
+                  </svg>
+                </div>
+                <h3>الشواهد والتقييم</h3>
+                <p>إدارة منظمة لرفع الشواهد ومراجعتها وتقييمها بدقة وموثوقية.</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 3v18h18" />
+                    <path d="M7 15l4-4 3 3 5-6" />
+                  </svg>
+                </div>
+                <h3>التقارير والتحسين</h3>
+                <p>لوحات متابعة وتقارير تحليلية وإدارة مشاريع التحسين المستمر.</p>
+              </div>
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                </div>
+                <h3>الحوكمة والشفافية</h3>
+                <p>مسارات عمل مرنة وصلاحيات متعددة تدعم تطبيق الحوكمة المؤسسية.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SLIDE 4: Objectives (أهداف النظام)
+           ========================================= -->
+      <section class="slide" data-slide="4" data-title="أهداف النظام">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="slide-badge">02</span>
+            <h2 class="slide-heading">أهداف النظام</h2>
+          </div>
+          <div class="sidf-brand">
+            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+            <div class="sidf-brand-svg">
+              <div class="sidf-wordmark"><span class="sidf-wordmark-en">SIDF</span><span class="sidf-wordmark-ar">صندوق
+                  التنمية الصناعية السعودي</span></div>
+              <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                  stroke-linejoin="round" />
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                  stroke-linejoin="round" opacity="0.88" />
+              </svg>
+            </div>
+          </div>
+        </header>
+
+        <div class="slide-body">
+          <div class="objectives-grid">
+            <article class="obj-card" data-num="01" onclick="toggleObjectiveFocus(this)">
+              <header>
+                <span class="obj-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                  </svg>
+                </span>
+                <span class="obj-num">01</span>
+              </header>
+              <p class="obj-text">أتمتة عمليات التميز المؤسسي بالكامل لتقليل الوقت والجهد.</p>
+            </article>
+
+            <article class="obj-card" data-num="02" onclick="toggleObjectiveFocus(this)">
+              <header>
+                <span class="obj-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                    <polyline points="2 17 12 22 22 17" />
+                    <polyline points="2 12 12 17 22 12" />
+                  </svg>
+                </span>
+                <span class="obj-num">02</span>
+              </header>
+              <p class="obj-text">توحيد أسلوب العمل لإدارة الممكنات والنتائج والشواهد.</p>
+            </article>
+
+            <article class="obj-card" data-num="03" onclick="toggleObjectiveFocus(this)">
+              <header>
+                <span class="obj-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <polyline points="12 7 12 12 15.5 14" />
+                  </svg>
+                </span>
+                <span class="obj-num">03</span>
+              </header>
+              <p class="obj-text">تسهيل متابعة المستهدفات والتقدم بشكل لحظي.</p>
+            </article>
+
+            <article class="obj-card" data-num="04" onclick="toggleObjectiveFocus(this)">
+              <header>
+                <span class="obj-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                </span>
+                <span class="obj-num">04</span>
+              </header>
+              <p class="obj-text">تعزيز الشفافية في رفع ومراجعة واعتماد الشواهد والتقارير.</p>
+            </article>
+
+            <article class="obj-card" data-num="05" onclick="toggleObjectiveFocus(this)">
+              <header>
+                <span class="obj-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="20" x2="18" y2="10" />
+                    <line x1="12" y1="20" x2="12" y2="4" />
+                    <line x1="6" y1="20" x2="6" y2="14" />
+                  </svg>
+                </span>
+                <span class="obj-num">05</span>
+              </header>
+              <p class="obj-text">لوحات إحصائية تفاعلية لدعم صنع القرار.</p>
+            </article>
+
+            <article class="obj-card" data-num="06" onclick="toggleObjectiveFocus(this)">
+              <header>
+                <span class="obj-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                  </svg>
+                </span>
+                <span class="obj-num">06</span>
+              </header>
+              <p class="obj-text">ربط الإدارات بالمعايير والنقاط الاسترشادية.</p>
+            </article>
+
+            <article class="obj-card" data-num="07" onclick="toggleObjectiveFocus(this)">
+              <header>
+                <span class="obj-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <circle cx="12" cy="12" r="5" />
+                    <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="obj-num">07</span>
+              </header>
+              <p class="obj-text">إدارة مؤشرات الأداء (الفعلية والمستهدفة).</p>
+            </article>
+
+            <article class="obj-card" data-num="08" onclick="toggleObjectiveFocus(this)">
+              <header>
+                <span class="obj-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
+                    <path d="M22 12A10 10 0 0 0 12 2v10z" />
+                  </svg>
+                </span>
+                <span class="obj-num">08</span>
+              </header>
+              <p class="obj-text">لوحات إحصائية تفاعلية لدعم صنع القرار.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SLIDE 5: Excellence Cycle (دورة التميز المؤسسي)
+           ========================================= -->
+      <section class="slide" data-slide="5" data-title="دورة التميز المؤسسي">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="slide-badge">03</span>
+            <h2 class="slide-heading">دورة التميز المؤسسي</h2>
+          </div>
+          <div class="sidf-brand">
+            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+            <div class="sidf-brand-svg">
+              <div class="sidf-wordmark"><span class="sidf-wordmark-en">SIDF</span><span class="sidf-wordmark-ar">صندوق
+                  التنمية الصناعية السعودي</span></div>
+              <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                  stroke-linejoin="round" />
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                  stroke-linejoin="round" opacity="0.88" />
+              </svg>
+            </div>
+          </div>
+        </header>
+
+        <div class="slide-body">
+          <div class="cycle-layout">
+            <div class="cycle-header">
+              <h2>دورة التميز المؤسسي الكاملة</h2>
+              <p>مسار متكامل يغطي جميع متطلبات جائزة الملك عبدالعزيز للجودة</p>
+            </div>
+
+            <div class="cycle-constellation" id="cycleConstellation" aria-label="المسار المتكامل لدورة التميز المؤسسي">
+              <!-- Dynamic SVG Closed-Loop Connectors & Active Radial Spoke -->
+              <svg class="cycle-flow-svg" id="cycleFlowSvg" aria-hidden="true"></svg>
+
+              <!-- Center Precision Dial with Semantic Progress Ring -->
+              <div class="cycle-hub-box" id="cycleHubBox">
+                <div class="progress-ring-wrapper">
+                  <progress id="cycleProgressRing" class="progress-ring" value="14" max="100"
+                    aria-label="تقدم دورة التميز المؤسسي" aria-valuetext="المرحلة 01 من 07 (14%)"></progress>
+                  <div class="progress-ring-content" aria-hidden="true">
+                    <span class="cycle-hub-meta">
+                      <span id="cycleHubStep">المرحلة 01 من 07</span>
+                      <span>•</span>
+                      <span id="cycleHubPct" dir="ltr">14%</span>
+                    </span>
+                    <span class="cycle-hub-icon" id="cycleHubIcon"></span>
+                    <strong class="cycle-hub-title" id="cycleHubTitle">تخطيط المستهدفات</strong>
+                    <p class="cycle-hub-desc" id="cycleHubDesc">تحديد الأهداف الاستراتيجية وربطها بمعايير الجائزة</p>
+                    <div class="cycle-hub-dots" id="cycleHubDots">
+                      <span
+                        class="is-active"></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 7 Constellation Stage Cards in Exact Clockwise Order (1 -> 7) -->
+              <button type="button" class="cycle-stage-card is-active" data-stage="0" onclick="setCycleStage(0)"
+                aria-pressed="true">
+                <span class="cycle-stage-badge" aria-hidden="true">
+                  <span class="cycle-stage-num">1</span>
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="8" y="2" width="8" height="4" rx="1" />
+                    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                  </svg>
+                </span>
+                <span class="cycle-stage-copy">
+                  <h3>أتمتة وتخطيط المستهدفات</h3>
+                  <p>تحديد الأهداف الاستراتيجية وربطها بمعايير الجائزة</p>
+                </span>
+              </button>
+
+              <button type="button" class="cycle-stage-card" data-stage="1" onclick="setCycleStage(1)"
+                aria-pressed="false">
+                <span class="cycle-stage-badge" aria-hidden="true">
+                  <span class="cycle-stage-num">2</span>
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="8" width="18" height="12" rx="2" />
+                    <path d="M8 8V6a4 4 0 0 1 8 0v2" />
+                    <line x1="3" y1="13" x2="21" y2="13" />
+                  </svg>
+                </span>
+                <span class="cycle-stage-copy">
+                  <h3>إدارة الممكنات</h3>
+                  <p>تنظيم وتوثيق الممكنات المؤسسية</p>
+                </span>
+              </button>
+
+              <button type="button" class="cycle-stage-card" data-stage="2" onclick="setCycleStage(2)"
+                aria-pressed="false">
+                <span class="cycle-stage-badge" aria-hidden="true">
+                  <span class="cycle-stage-num">3</span>
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="4" width="18" height="12" rx="2" />
+                    <path d="M7 12l3-3 3 2 4-4" />
+                    <path d="M12 16v4M8 20h8" />
+                  </svg>
+                </span>
+                <span class="cycle-stage-copy">
+                  <h3>ربط المؤشرات</h3>
+                  <p>ربط النقاط الاسترشادية بالإدارات والمؤشرات</p>
+                </span>
+              </button>
+
+              <button type="button" class="cycle-stage-card" data-stage="3" onclick="setCycleStage(3)"
+                aria-pressed="false">
+                <span class="cycle-stage-badge" aria-hidden="true">
+                  <span class="cycle-stage-num">4</span>
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="8" y1="13" x2="16" y2="13" />
+                    <line x1="8" y1="17" x2="13" y2="17" />
+                  </svg>
+                </span>
+                <span class="cycle-stage-copy">
+                  <h3>إدارة الشواهد</h3>
+                  <p>جمع وتنظيم الشواهد والوثائق الداعمة</p>
+                </span>
+              </button>
+
+              <button type="button" class="cycle-stage-card" data-stage="4" onclick="setCycleStage(4)"
+                aria-pressed="false">
+                <span class="cycle-stage-badge" aria-hidden="true">
+                  <span class="cycle-stage-num">5</span>
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="M9 12l2 2 4-4" />
+                  </svg>
+                </span>
+                <span class="cycle-stage-copy">
+                  <h3>التقييم الذاتي</h3>
+                  <p>تقييم شامل وفق معايير RADAR</p>
+                </span>
+              </button>
+
+              <button type="button" class="cycle-stage-card" data-stage="5" onclick="setCycleStage(5)"
+                aria-pressed="false">
+                <span class="cycle-stage-badge" aria-hidden="true">
+                  <span class="cycle-stage-num">6</span>
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <line x1="9" y1="17" x2="9" y2="14" />
+                    <line x1="12" y1="17" x2="12" y2="11" />
+                    <line x1="15" y1="17" x2="15" y2="13" />
+                  </svg>
+                </span>
+                <span class="cycle-stage-copy">
+                  <h3>التقارير</h3>
+                  <p>تقارير تفاعلية ولوحات متابعة</p>
+                </span>
+              </button>
+
+              <button type="button" class="cycle-stage-card" data-stage="6" onclick="setCycleStage(6)"
+                aria-pressed="false">
+                <span class="cycle-stage-badge" aria-hidden="true">
+                  <span class="cycle-stage-num">7</span>
+                  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                    <polyline points="16 7 22 7 22 13" />
+                  </svg>
+                </span>
+                <span class="cycle-stage-copy">
+                  <h3>التحسين المستمر</h3>
+                  <p>مشاريع تحسين ومتابعة الأداء</p>
+                </span>
+              </button>
+            </div>
+
+            <div class="cycle-orbit-controls">
+              <button type="button" class="cycle-btn" onclick="stepCycle(-1)">→ السابقة</button>
+              <button type="button" class="cycle-btn" id="cycleAutoBtn" onclick="toggleCycleAuto()">▶ تشغيل
+                تلقائي</button>
+              <button type="button" class="cycle-btn cycle-btn--primary" onclick="stepCycle(1)">التالية ←</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SLIDE 6: Ambassador Summary Workflow (سير العمل للسفير)
+           ========================================= -->
+      <section class="slide" data-slide="6" data-title="سير العمل للسفير">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="slide-badge">04</span>
+            <h2 class="slide-heading">سير العمل للسفير</h2>
+          </div>
+          <div class="sidf-brand">
+            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+            <div class="sidf-brand-svg">
+              <div class="sidf-wordmark"><span class="sidf-wordmark-en">SIDF</span><span class="sidf-wordmark-ar">صندوق
+                  التنمية الصناعية السعودي</span></div>
+              <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                  stroke-linejoin="round" />
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                  stroke-linejoin="round" opacity="0.88" />
+              </svg>
+            </div>
+          </div>
+        </header>
+
+        <div class="slide-body">
+          <div class="summary-flow-wrap">
+            <div class="summary-flow-intro">
+              <p>ملخص مسار العمل الموحّد لسفير تميز الأعمال من مرحلة التهيئة والإسناد وحتى اعتماد المخرجات والتقارير</p>
+              <span class="summary-flow-pill">5 مراحل أساسية</span>
+            </div>
+
+            <div class="summary-flow-track">
+              <article class="sf-step" onclick="toggleSummaryStep(this)">
+                <div class="sf-step-head">
+                  <span class="sf-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <line x1="19" y1="8" x2="19" y2="14" />
+                      <line x1="22" y1="11" x2="16" y2="11" />
+                    </svg>
+                  </span>
+                  <span class="sf-num">01</span>
+                </div>
+                <span class="sf-role">أخصائي التميز المؤسسي</span>
+                <h3>التهيئة والإسناد</h3>
+                <p>ربط النقاط الاستشارية بالإدارات، تعيين سفير النقطة، وإطلاق طلب رفع الشواهد.</p>
+              </article>
+
+              <span class="sf-connector" aria-hidden="true">←</span>
+
+              <article class="sf-step" onclick="toggleSummaryStep(this)">
+                <div class="sf-step-head">
+                  <span class="sf-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                      <polyline points="17 8 12 3 7 8" />
+                      <line x1="12" y1="3" x2="12" y2="15" />
+                    </svg>
+                  </span>
+                  <span class="sf-num">02</span>
+                </div>
+                <span class="sf-role">سفير النقطة / سفير المحور</span>
+                <h3>رفع الشواهد والمستهدفات</h3>
+                <p>تجميع الشواهد الداعمة ورفعها بالنظام وإدخال مستهدفات المؤشرات المطلوبة.</p>
+              </article>
+
+              <span class="sf-connector" aria-hidden="true">←</span>
+
+              <article class="sf-step" onclick="toggleSummaryStep(this)">
+                <div class="sf-step-head">
+                  <span class="sf-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                      <polyline points="14 2 14 8 20 8" />
+                      <path d="M9 15l2 2 4-4" />
+                    </svg>
+                  </span>
+                  <span class="sf-num">03</span>
+                </div>
+                <span class="sf-role">سفير النقطة / سفير المحور</span>
+                <h3>المراجعة وإضافة الممارسات</h3>
+                <p>مراجعة الشواهد والبيانات المدخلة وتوثيق الممارسات المؤسسية قبل الرفع النهائي.</p>
+              </article>
+
+              <span class="sf-connector" aria-hidden="true">←</span>
+
+              <article class="sf-step sf-step--decision" onclick="toggleSummaryStep(this)">
+                <div class="sf-step-head">
+                  <span class="sf-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                      <line x1="12" y1="17" x2="12.01" y2="17" />
+                    </svg>
+                  </span>
+                  <span class="sf-num">04</span>
+                </div>
+                <span class="sf-role">نقطة التحقق والاعتماد</span>
+                <h3>الإرسال والاعتماد</h3>
+                <p>إرسال الشواهد والبيانات للاعتماد والتحقق من استيفائها للمعايير.</p>
+                <div class="sf-decision-badges">
+                  <span class="sf-badge-yes">نعم: اعتماد</span>
+                  <span class="sf-badge-no">لا: إعادة الدورة ↩</span>
+                </div>
+              </article>
+
+              <span class="sf-connector" aria-hidden="true">←</span>
+
+              <article class="sf-step" onclick="toggleSummaryStep(this)">
+                <div class="sf-step-head">
+                  <span class="sf-icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                      <polyline points="14 2 14 8 20 8" />
+                      <line x1="16" y1="13" x2="8" y2="13" />
+                      <line x1="16" y1="17" x2="8" y2="17" />
+                    </svg>
+                  </span>
+                  <span class="sf-num">05</span>
+                </div>
+                <span class="sf-role">المخرجات النهائية</span>
+                <h3>التصدير ومراجعة النتائج</h3>
+                <p>إتمام الاعتماد، تصدير ملف PDF لبطاقة العرض، ومراجعة تقرير النتائج النهائي.</p>
+              </article>
+            </div>
+
+            <div class="summary-flow-footer">
+              <div class="summary-loop-note">
+                <span class="summary-loop-badge">في حال عدم الاعتماد</span>
+                <span>تُعاد الدورة تلقائيًا إلى مرحلة <strong>رفع الشواهد والمستهدفات (02)</strong> لاستكمال التعديلات
+                  المطلوبة.</span>
+              </div>
+              <button type="button" class="sf-detail-btn" onclick="goToSlide(7)">
+                <span>استعراض الخطوات التفصيلية</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                  <path d="M19 12H5M12 19l-7-7 7-7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SLIDE 7: Ambassador Detailed Steps (الخطوات التفصيلية)
+           ========================================= -->
+      <section class="slide" data-slide="7" data-title="الخطوات التفصيلية لسفير تميز الأعمال">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="slide-badge">05</span>
+            <h2 class="slide-heading">الخطوات التفصيلية لسفير تميز الأعمال</h2>
+          </div>
+          <div class="sidf-brand">
+            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+            <div class="sidf-brand-svg">
+              <div class="sidf-wordmark"><span class="sidf-wordmark-en">SIDF</span><span class="sidf-wordmark-ar">صندوق
+                  التنمية الصناعية السعودي</span></div>
+              <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                  stroke-linejoin="round" />
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                  stroke-linejoin="round" opacity="0.88" />
+              </svg>
+            </div>
+          </div>
+        </header>
+
+        <div class="slide-body">
+          <div class="workflow-toolbar">
+            <div class="lane-filters" role="group" aria-label="تصفية مسار الدور">
+              <button class="lane-filter-btn active" onclick="filterLane('all', this)">عرض المسار الكامل</button>
+              <button class="lane-filter-btn" onclick="filterLane('specialist', this)">أخصائي التميز المؤسسي</button>
+              <button class="lane-filter-btn" onclick="filterLane('point', this)">سفير النقطة</button>
+              <button class="lane-filter-btn" onclick="filterLane('axis', this)">سفير المحور</button>
+            </div>
+            <div class="flow-legend" aria-hidden="true">
+              <span class="flow-legend-item"><span class="legend-line-solid"></span><span>مسار الاعتماد</span></span>
+              <span class="flow-legend-item"><span class="legend-line-dashed"></span><span>إعادة الدورة</span></span>
+              <span class="flow-legend-item"><span class="legend-dot-end"></span><span>اكتمال الإجراء</span></span>
+            </div>
+          </div>
+
+          <div class="flowchart-card">
+            <svg class="flowchart-svg" viewBox="0 0 1280 560" role="img"
+              aria-label="مخطط الخطوات التفصيلية لسفير تميز الأعمال">
+              <defs>
+                <filter id="fcShadow" x="-10%" y="-15%" width="120%" height="140%">
+                  <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#4e4e4d" flood-opacity="0.08" />
+                </filter>
+                <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5"
+                  orient="auto-start-reverse">
+                  <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#72a546" />
+                </marker>
+                <marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5"
+                  orient="auto-start-reverse">
+                  <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#4e4e4d" />
+                </marker>
+              </defs>
+
+              <!-- Outer Frame -->
+              <rect x="8" y="8" width="1264" height="544" rx="16" fill="#ffffff" stroke="rgba(78,78,77,0.18)"
+                stroke-width="1.5" />
+
+              <!-- Right Role Sidebar Background -->
+              <path d="M 1090 8 H 1256 A 16 16 0 0 1 1272 24 V 536 A 16 16 0 0 1 1256 552 H 1090 Z"
+                fill="rgba(114,165,70,0.08)" />
+              <!-- Subtle right accent strip -->
+              <path d="M 1264 8 H 1256 A 16 16 0 0 1 1272 24 V 536 A 16 16 0 0 1 1256 552 H 1264 Z" fill="#72a546" />
+              <!-- Vertical Divider separating Roles & Diagram -->
+              <line x1="1090" y1="8" x2="1090" y2="552" stroke="rgba(114,165,70,0.32)" stroke-width="1.5" />
+
+              <!-- Horizontal Swimlane Dividers -->
+              <line x1="8" y1="148" x2="1272" y2="148" stroke="rgba(78,78,77,0.16)" stroke-width="1.2" />
+              <line x1="8" y1="354" x2="1272" y2="354" stroke="rgba(78,78,77,0.16)" stroke-width="1.2" />
+
+              <!-- ===================================================
+                   LANE 1: أخصائي التميز المؤسسي (y: 8..148)
+                   =================================================== -->
+              <g class="swimlane" data-lane="specialist">
+                <!-- Role Avatar & Title -->
+                <circle cx="1181" cy="56" r="22" fill="#ffffff" stroke="rgba(114,165,70,0.45)" stroke-width="1.5" />
+                <circle cx="1181" cy="50" r="6" fill="#72a546" />
+                <path d="M 1169 68 C 1169 60 1193 60 1193 68" fill="#72a546" />
+                <text x="1181" y="99" fill="#4e4e4d" font-size="14" font-weight="700" text-anchor="middle">أخصائي
+                  التميز</text>
+                <text x="1181" y="119" fill="#4e4e4d" font-size="14" font-weight="700"
+                  text-anchor="middle">المؤسسي</text>
+
+                <!-- Step 1 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="854" y="45" width="196" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="1032" cy="45" r="12" />
+                  <text class="fc-step-num" x="1032" y="49">1</text>
+                  <text class="fc-node-title" x="952" y="74">ربط النقاط</text>
+                  <text class="fc-node-title" x="952" y="94">الاستشارية بالإدارات</text>
+                </g>
+
+                <!-- Arrow 1 -> 2 -->
+                <path class="fc-connector" d="M 854 78 H 818" marker-end="url(#arrowGreen)" />
+
+                <!-- Step 2 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="636" y="45" width="176" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="794" cy="45" r="12" />
+                  <text class="fc-step-num" x="794" y="49">2</text>
+                  <text class="fc-node-title" x="724" y="83">تعيين سفير النقطة</text>
+                </g>
+
+                <!-- Arrow 2 -> 3 -->
+                <path class="fc-connector" d="M 636 78 H 600" marker-end="url(#arrowGreen)" />
+
+                <!-- Step 3 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="418" y="45" width="176" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="576" cy="45" r="12" />
+                  <text class="fc-step-num" x="576" y="49">3</text>
+                  <text class="fc-node-title" x="506" y="83">طلب رفع الشواهد</text>
+                </g>
+
+                <!-- Orthogonal Handoff Connector: Lane 1 Step 3 -> Lane 2 Step 1 -->
+                <path class="fc-handoff" d="M 506 111 V 164 Q 506 172 514 172 H 975 Q 983 172 983 180 V 198"
+                  marker-end="url(#arrowGreen)" />
+                <rect x="694" y="160" width="110" height="24" rx="12" fill="#ffffff" stroke="rgba(114,165,70,0.45)"
+                  stroke-width="1" />
+                <text x="749" y="176" fill="#72a546" font-size="11.5" font-weight="700" text-anchor="middle">إسناد
+                  المهمة</text>
+              </g>
+
+              <!-- ===================================================
+                   LANE 2: سفير النقطة (y: 148..354)
+                   =================================================== -->
+              <g class="swimlane" data-lane="point">
+                <!-- Role Avatar & Title -->
+                <circle cx="1181" cy="232" r="22" fill="#ffffff" stroke="rgba(114,165,70,0.45)" stroke-width="1.5" />
+                <circle cx="1181" cy="226" r="6" fill="#72a546" />
+                <path d="M 1169 244 C 1169 236 1193 236 1193 244" fill="#72a546" />
+                <text x="1181" y="276" fill="#4e4e4d" font-size="14" font-weight="700" text-anchor="middle">سفير
+                  النقطة</text>
+
+                <!-- Step 1 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="916" y="204" width="134" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="1032" cy="204" r="12" />
+                  <text class="fc-step-num" x="1032" y="208">1</text>
+                  <text class="fc-node-title" x="983" y="242">رفع الشواهد</text>
+                </g>
+
+                <!-- Arrow 1 -> 2 -->
+                <path class="fc-connector" d="M 916 237 H 886" marker-end="url(#arrowGreen)" />
+
+                <!-- Step 2 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="746" y="204" width="134" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="862" cy="204" r="12" />
+                  <text class="fc-step-num" x="862" y="208">2</text>
+                  <text class="fc-node-title" x="813" y="242">مراجعة الشواهد</text>
+                </g>
+
+                <!-- Arrow 2 -> 3 -->
+                <path class="fc-connector" d="M 746 237 H 716" marker-end="url(#arrowGreen)" />
+
+                <!-- Step 3 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="576" y="204" width="134" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="692" cy="204" r="12" />
+                  <text class="fc-step-num" x="692" y="208">3</text>
+                  <text class="fc-node-title" x="643" y="242">إضافة الممارسة</text>
+                </g>
+
+                <!-- Arrow 3 -> 4 -->
+                <path class="fc-connector" d="M 576 237 H 546" marker-end="url(#arrowGreen)" />
+
+                <!-- Step 4 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="396" y="204" width="144" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="522" cy="204" r="12" />
+                  <text class="fc-step-num" x="522" y="208">4</text>
+                  <text class="fc-node-title" x="468" y="233">إرسال الشواهد</text>
+                  <text class="fc-node-title" x="468" y="253">للاعتماد</text>
+                </g>
+
+                <!-- Arrow 4 -> Decision -->
+                <path class="fc-connector" d="M 396 237 H 366" marker-end="url(#arrowGreen)" />
+
+                <!-- Decision Diamond -->
+                <g filter="url(#fcShadow)">
+                  <text x="330" y="193" fill="#4e4e4d" font-size="12.5" font-weight="700" text-anchor="middle">هل تم
+                    الإعتماد؟</text>
+                  <polygon points="330,207 360,237 330,267 300,237" fill="#4e4e4d" stroke="#72a546" stroke-width="2" />
+                  <text x="330" y="243" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">؟</text>
+                </g>
+
+                <!-- YES branch -> Step 5 -->
+                <path class="fc-connector" d="M 300 237 H 250" marker-end="url(#arrowGreen)" />
+                <rect x="256" y="213" width="38" height="20" rx="10" fill="rgba(114,165,70,0.14)" />
+                <text x="275" y="227" fill="#72a546" font-size="11.5" font-weight="700" text-anchor="middle">نعم</text>
+
+                <!-- Step 5 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="96" y="204" width="148" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="226" cy="204" r="12" />
+                  <text class="fc-step-num" x="226" y="208">5</text>
+                  <text class="fc-node-title" x="170" y="233">تصدير ملف PDF</text>
+                  <text class="fc-node-title" x="170" y="253">لبطاقة العرض</text>
+                </g>
+
+                <!-- Arrow Step 5 -> End -->
+                <path class="fc-connector" d="M 96 237 H 70" marker-end="url(#arrowGreen)" />
+
+                <!-- End Terminal -->
+                <g>
+                  <circle cx="46" cy="237" r="19" fill="rgba(114,165,70,0.18)" />
+                  <circle cx="46" cy="237" r="13" fill="#72a546" />
+                  <path d="M 40.5 237 L 44.5 241 L 52 233" fill="none" stroke="#ffffff" stroke-width="2.4"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </g>
+
+                <!-- NO Loop-back Connector -> Step 1 -->
+                <path class="fc-loop" d="M 330 267 V 314 Q 330 322 338 322 H 975 Q 983 322 983 314 V 276"
+                  marker-end="url(#arrowGray)" />
+                <rect x="339" y="280" width="28" height="20" rx="10" fill="rgba(78,78,77,0.1)" />
+                <text x="353" y="294" fill="#4e4e4d" font-size="11.5" font-weight="700" text-anchor="middle">لا</text>
+                <rect x="606" y="310" width="102" height="24" rx="12" fill="#ffffff" stroke="rgba(78,78,77,0.3)"
+                  stroke-width="1" />
+                <text x="657" y="326" fill="#4e4e4d" font-size="11.5" font-weight="700" text-anchor="middle">إعادة
+                  الدورة</text>
+              </g>
+
+              <!-- ===================================================
+                   LANE 3: سفير المحور (y: 354..552)
+                   =================================================== -->
+              <g class="swimlane" data-lane="axis">
+                <!-- Role Avatar & Title -->
+                <circle cx="1181" cy="434" r="22" fill="#ffffff" stroke="rgba(114,165,70,0.45)" stroke-width="1.5" />
+                <circle cx="1181" cy="428" r="6" fill="#72a546" />
+                <path d="M 1169 446 C 1169 438 1193 438 1193 446" fill="#72a546" />
+                <text x="1181" y="478" fill="#4e4e4d" font-size="14" font-weight="700" text-anchor="middle">سفير
+                  المحور</text>
+
+                <!-- Step 1 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="874" y="406" width="176" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="1032" cy="406" r="12" />
+                  <text class="fc-step-num" x="1032" y="410">1</text>
+                  <text class="fc-node-title" x="962" y="435">رفع الشواهد وإدخال</text>
+                  <text class="fc-node-title" x="962" y="455">المستهدفات</text>
+                </g>
+
+                <!-- Arrow 1 -> 2 -->
+                <path class="fc-connector" d="M 874 439 H 850" marker-end="url(#arrowGreen)" />
+
+                <!-- Step 2 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="706" y="406" width="138" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="826" cy="406" r="12" />
+                  <text class="fc-step-num" x="826" y="410">2</text>
+                  <text class="fc-node-title" x="775" y="444">مراجعة البيانات</text>
+                </g>
+
+                <!-- Arrow 2 -> 3 -->
+                <path class="fc-connector" d="M 706 439 H 682" marker-end="url(#arrowGreen)" />
+
+                <!-- Step 3 -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="538" y="406" width="138" height="66" rx="12" />
+                  <circle class="fc-step-circle" cx="658" cy="406" r="12" />
+                  <text class="fc-step-num" x="658" y="410">3</text>
+                  <text class="fc-node-title" x="607" y="444">إرسالها للاعتماد</text>
+                </g>
+
+                <!-- Arrow 3 -> Decision -->
+                <path class="fc-connector" d="M 538 439 H 512" marker-end="url(#arrowGreen)" />
+
+                <!-- Decision Diamond -->
+                <g filter="url(#fcShadow)">
+                  <text x="476" y="395" fill="#4e4e4d" font-size="12.5" font-weight="700" text-anchor="middle">هل تم
+                    الإعتماد؟</text>
+                  <polygon points="476,409 506,439 476,469 446,439" fill="#4e4e4d" stroke="#72a546" stroke-width="2" />
+                  <text x="476" y="445" fill="#ffffff" font-size="16" font-weight="700" text-anchor="middle">؟</text>
+                </g>
+
+                <!-- YES branch -> Approved -->
+                <path class="fc-connector" d="M 446 439 H 398" marker-end="url(#arrowGreen)" />
+                <rect x="403" y="415" width="38" height="20" rx="10" fill="rgba(114,165,70,0.14)" />
+                <text x="422" y="429" fill="#72a546" font-size="11.5" font-weight="700" text-anchor="middle">نعم</text>
+
+                <!-- Approved Node -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="282" y="406" width="110" height="66" rx="12" />
+                  <text class="fc-node-title" x="337" y="444">تم الاعتماد</text>
+                </g>
+
+                <!-- Arrow Approved -> Review Results -->
+                <path class="fc-connector" d="M 282 439 H 258" marker-end="url(#arrowGreen)" />
+
+                <!-- Review Results Node -->
+                <g class="fc-node" onclick="toggleFlowStep(this)" filter="url(#fcShadow)">
+                  <rect class="fc-node-box" x="106" y="406" width="146" height="66" rx="12" />
+                  <text class="fc-node-title" x="179" y="435">مراجعة تقرير</text>
+                  <text class="fc-node-title" x="179" y="455">النتائج</text>
+                </g>
+
+                <!-- Arrow Review -> End -->
+                <path class="fc-connector" d="M 106 439 H 70" marker-end="url(#arrowGreen)" />
+
+                <!-- End Terminal -->
+                <g>
+                  <circle cx="46" cy="439" r="19" fill="rgba(114,165,70,0.18)" />
+                  <circle cx="46" cy="439" r="13" fill="#72a546" />
+                  <path d="M 40.5 439 L 44.5 443 L 52 435" fill="none" stroke="#ffffff" stroke-width="2.4"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </g>
+
+                <!-- NO Loop-back Connector -> Step 1 -->
+                <path class="fc-loop" d="M 476 469 V 516 Q 476 524 484 524 H 954 Q 962 524 962 516 V 478"
+                  marker-end="url(#arrowGray)" />
+                <rect x="485" y="482" width="28" height="20" rx="10" fill="rgba(78,78,77,0.1)" />
+                <text x="499" y="496" fill="#4e4e4d" font-size="11.5" font-weight="700" text-anchor="middle">لا</text>
+                <rect x="668" y="512" width="102" height="24" rx="12" fill="#ffffff" stroke="rgba(78,78,77,0.3)"
+                  stroke-width="1" />
+                <text x="719" y="528" fill="#4e4e4d" font-size="11.5" font-weight="700" text-anchor="middle">إعادة
+                  الدورة</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SLIDE 8: Training Plan (خطة التدريب)
+           ========================================= -->
+      <section class="slide" data-slide="8" data-title="خطة التدريب">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="slide-badge">06</span>
+            <h2 class="slide-heading">خطة التدريب</h2>
+          </div>
+          <div class="sidf-brand">
+            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+            <div class="sidf-brand-svg">
+              <div class="sidf-wordmark"><span class="sidf-wordmark-en">SIDF</span><span class="sidf-wordmark-ar">صندوق
+                  التنمية الصناعية السعودي</span></div>
+              <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                  stroke-linejoin="round" />
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                  stroke-linejoin="round" opacity="0.88" />
+              </svg>
+            </div>
+          </div>
+        </header>
+
+        <div class="slide-body">
+          <div class="table-card">
+            <div tabindex="0" role="region" aria-labelledby="training-plan-caption" class="table-wrapper">
+              <table class="training-table">
+                <caption id="training-plan-caption">جدول خطة التدريب لنظام تميز</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">الورشة</th>
+                    <th scope="col">اليوم</th>
+                    <th scope="col">التاريخ</th>
+                    <th scope="col">الوقت</th>
+                    <th scope="col">المكان</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">الورشة الأولى</th>
+                    <td>الثلاثاء</td>
+                    <td dir="ltr" style="text-align:right;">15 / 09 / 2026م</td>
+                    <td>1:00 – 3:00م</td>
+                    <td><span class="loc-chip"> تيمز</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">الورشة الثانية</th>
+                    <td>الأربعاء</td>
+                    <td dir="ltr" style="text-align:right;">16 / 09 / 2026م</td>
+                    <td>1:00 – 3:00م</td>
+                    <td><span class="loc-chip"> تيمز</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="training-note">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="12" y1="8" x2="12" y2="12" />
+                <line x1="12" y1="16" x2="12.01" y2="16" />
+              </svg>
+              <span>تُعقد الورش التدريبية عن بُعد عبر Microsoft Teams لضمان مشاركة جميع سفراء التميز.</span>
+            </div>
+
+            <div class="training-alert" role="note" aria-label="تنويه هام حول الموعد">
+              <span class="training-alert-star" aria-hidden="true">★</span>
+              <span class="training-alert-text">سيتم تحديد موعد جديد وتعديله في الملف</span>
+              <span class="training-alert-star" aria-hidden="true">★</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SLIDE 9: Live Demo (عرض مباشر لنظام تميز)
+           ========================================= -->
+      <section class="slide" data-slide="9" data-title="عرض مباشر لنظام تميز">
+        <header class="slide-header">
+          <div class="slide-title-group">
+            <span class="slide-badge">07</span>
+            <h2 class="slide-heading">عرض مباشر لنظام تميز</h2>
+          </div>
+          <div class="sidf-brand">
+            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+            <div class="sidf-brand-svg">
+              <div class="sidf-wordmark"><span class="sidf-wordmark-en">SIDF</span><span class="sidf-wordmark-ar">صندوق
+                  التنمية الصناعية السعودي</span></div>
+              <svg width="32" height="32" viewBox="0 0 40 40" fill="none">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                  stroke-linejoin="round" />
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                  stroke-linejoin="round" opacity="0.88" />
+              </svg>
+            </div>
+          </div>
+        </header>
+
+        <div class="slide-body">
+          <div class="demo-browser">
+            <div class="demo-chrome">
+              <div class="demo-dots"><span></span><span></span><span></span></div>
+              <div class="demo-url">
+                <svg class="demo-url-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+                <span>tamayoz.sidf.gov.sa</span>
+              </div>
+              <button type="button" class="demo-zoom-btn" onclick="openSystemZoom()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+                <span>تكبير الشاشة</span>
+              </button>
+            </div>
+
+            <div class="demo-screenshot-stage" onclick="openSystemZoom()" title="اضغط لتكبير واجهة نظام تميز">
+              <img class="demo-screenshot-img" src="assets/tamayoz-system.jpeg"
+                alt="واجهة تسجيل الدخول لنظام تميز — صندوق التنمية الصناعية السعودي" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================
+           SLIDE 10: Thank You (شكرًا لكم)
+           ========================================= -->
+      <section class="slide slide--cover" data-slide="10" data-title="شكرًا لكم">
+        <header class="slide-header">
+          <div class="sidf-brand">
+            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+            <div class="sidf-brand-svg">
+              <div class="sidf-wordmark"><span class="sidf-wordmark-en">SIDF</span><span class="sidf-wordmark-ar">صندوق
+                  التنمية الصناعية السعودي</span></div>
+              <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                  stroke-linejoin="round" />
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                  stroke-linejoin="round" opacity="0.88" />
+              </svg>
+            </div>
+          </div>
+        </header>
+
+        <div class="slide-body">
+          <div class="thanks-wrap">
+            <h2 class="thanks-title">شكرًا لكم</h2>
+            <div class="hero-accent-line" aria-hidden="true"></div>
+
+            <div class="thanks-contact-card">
+              <div class="thanks-contact-head">
+                <span class="thanks-contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="M22 7l-10 6L2 7" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>للتواصل والدعم والمساعدة</h3>
+                  <p>للاستفسارات أو طلب المساعدة حول نظام تميز، يسعدنا تواصلكم عبر البريد الإلكتروني</p>
+                </div>
+              </div>
+
+              <div class="thanks-email-row">
+                <a id="supportEmail" class="thanks-email-link" href="mailto:tamayoz@example.com"
+                  dir="ltr">tamayoz@example.com</a>
+                <span class="copy">
+                  <button type="button" class="copy-button" command="--copy" commandfor="supportEmail"
+                    aria-label="نسخ البريد الإلكتروني" title="نسخ البريد الإلكتروني">
+                    <svg class="icon-copy" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                    </svg>
+                    <svg class="icon-check" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2.4" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                  </button>
+                  <span class="tip" role="status"></span>
+                </span>
+              </div>
+            </div>
+
+            <button class="btn-primary" onclick="goToSlide(1)">
+              <span>العودة إلى البداية</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Classification Footer -->
+    <div class="classification-tag">Classification: Public</div>
+
+    <!-- =========================================
+         SECTION: Navigation
+         ========================================= -->
+    <!-- Floating Presenter Navigation Controls -->
+    <nav class="controls" aria-label="التحكم في العرض التقديمي">
+      <button class="ctrl-btn" id="prevBtn" onclick="prevSlide()" aria-label="الشريحة السابقة"
+        title="الشريحة السابقة (→)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+          <path d="M9 18l6-6-6-6" />
+        </svg>
+      </button>
+
+      <div class="dots" id="dotsContainer" aria-label="الانتقال إلى شريحة"></div>
+      <span class="slide-counter" id="slideCounter">01 / 10</span>
+
+      <button class="ctrl-btn" id="nextBtn" onclick="nextSlide()" aria-label="الشريحة التالية"
+        title="الشريحة التالية (←)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+          <path d="M15 18l-6-6 6-6" />
+        </svg>
+      </button>
+
+      <span class="ctrl-divider" aria-hidden="true"></span>
+
+      <button class="ctrl-btn" onclick="toggleOverview()" aria-label="عرض جميع الشرائح" title="عرض جميع الشرائح (G)">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <rect x="3" y="3" width="7" height="7" rx="1" />
+          <rect x="14" y="3" width="7" height="7" rx="1" />
+          <rect x="3" y="14" width="7" height="7" rx="1" />
+          <rect x="14" y="14" width="7" height="7" rx="1" />
+        </svg>
+      </button>
+
+      <button class="ctrl-btn" onclick="toggleFullscreen()" aria-label="ملء الشاشة" title="ملء الشاشة (F)">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
+        </svg>
+      </button>
+    </nav>
+  </div>
+
+  <!-- =========================================
+       SECTION: Modals
+       ========================================= -->
+  <!-- Slide Overview Grid Modal -->
+  <div class="overview-modal" id="overviewModal" role="dialog" aria-modal="true" aria-label="فهرس الشرائح">
+    <div class="overview-head">
+      <h2 id="overviewTitle" style="font-size:1.4rem;">جميع شرائح العرض (10)</h2>
+      <button class="ctrl-btn" onclick="toggleOverview()" style="color:#fff; background:rgba(255,255,255,0.12);"
+        aria-label="إغلاق">✕</button>
+    </div>
+    <div class="overview-grid" id="overviewGrid"></div>
+  </div>
+
+  <!-- System Screenshot Zoom Dialog -->
+  <dialog id="systemZoomDialog" class="zoom-dialog" closedby="any" aria-labelledby="zoomDialogTitle">
+    <div class="zoom-dialog-bar">
+      <strong id="zoomDialogTitle" style="font-size:0.95rem;">عرض مباشر لنظام تميز — SIDF</strong>
+      <button type="button" class="zoom-dialog-close" onclick="document.getElementById('systemZoomDialog').close()"
+        aria-label="إغلاق العرض المكبر">✕</button>
+    </div>
+    <img src="assets/tamayoz-system.jpeg" alt="واجهة تسجيل الدخول لنظام تميز — عرض مكبر" />
+  </dialog>
+
+  <!-- Demo Toast -->
+  <div class="demo-toast" id="demoToast" role="status" aria-live="polite"></div>
+
+  <!-- =========================================
+       SECTION: Scripts
+       ========================================= -->
+  <script src="script.js"></script>
+</body>
+
+</html>
