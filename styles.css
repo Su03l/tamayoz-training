@@ -2170,13 +2170,36 @@ progress.progress-ring {
   font-size: 0.96rem;
   font-weight: 700;
   color: #4e4e4d;
-  min-width: min(290px, 48vw);
+  min-width: min(310px, 48vw);
   text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.demo-url:hover,
+.demo-url:focus-visible {
+  border-color: #72a546;
+  color: #72a546;
+  box-shadow: 0 4px 14px rgba(114, 165, 70, 0.16);
+  outline: none;
 }
 
 .demo-url-icon {
   color: #72a546;
   flex-shrink: 0;
+}
+
+.demo-url-ext {
+  color: rgba(78, 78, 77, 0.55);
+  flex-shrink: 0;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.demo-url:hover .demo-url-ext,
+.demo-url:focus-visible .demo-url-ext {
+  color: #72a546;
+  transform: translate(1px, -1px);
 }
 
 .demo-zoom-btn {
