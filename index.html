@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 
 <body>
@@ -34,10 +34,14 @@
       <!-- =========================================
            SLIDE 1: Cover
            ========================================= -->
-      <section class="slide slide--cover active" data-slide="1" data-title="ورشة عمل تدريب — نظام تميز">
+      <section class="slide slide--cover slide--ppt-dark slide--ppt-cover active" data-slide="1" data-dark="true"
+        data-title="ورشة عمل تدريب — نظام تميز">
+        <img class="ppt-bg-img" src="assets/ppt-cover-bg.jpg" alt="" aria-hidden="true" fetchpriority="high" width="1920"
+          height="1080" decoding="async" />
         <header class="slide-header">
-          <div class="sidf-brand" aria-label="صندوق التنمية الصناعية السعودي SIDF">
-            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+          <div class="sidf-brand sidf-brand--white" aria-label="صندوق التنمية الصناعية السعودي SIDF">
+            <img class="custom-logo" src="assets/sidf-logo-white.png" width="270" height="152"
+              alt="صندوق التنمية الصناعية السعودي SIDF"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
             <div class="sidf-brand-svg">
               <div class="sidf-wordmark">
@@ -45,9 +49,9 @@
                 <span class="sidf-wordmark-ar">صندوق التنمية الصناعية السعودي</span>
               </div>
               <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
-                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#ffffff" stroke-width="3.2"
                   stroke-linejoin="round" />
-                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#ffffff" stroke-width="2.6"
                   stroke-linejoin="round" opacity="0.88" />
               </svg>
             </div>
@@ -55,17 +59,18 @@
         </header>
 
         <div class="slide-body">
-          <div class="hero-wrap">
-            <p class="hero-kicker">ورشة عمل تدريب</p>
-            <h1 class="hero-title">نظام تميز</h1>
-            <div class="hero-accent-line" aria-hidden="true"></div>
-            <div class="hero-actions">
-              <button class="btn-primary" onclick="goToSlide(2)">
-                <span>ابدأ العرض</span>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
-                  <path d="M19 12H5M12 19l-7-7 7-7" />
-                </svg>
-              </button>
+          <div class="hero-wrap hero-wrap--ppt">
+            <div class="hero-ppt-content">
+              <h1 class="hero-kicker hero-ppt-title">ورشة عمل تدريب</h1>
+              <p class="hero-title hero-ppt-subtitle">نظام تميز</p>
+              <div class="hero-actions">
+                <button class="btn-primary btn-ppt-primary" onclick="goToSlide(2)">
+                  <span>ابدأ العرض</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <path d="M19 12H5M12 19l-7-7 7-7" />
+                  </svg>
+                </button>
+              </div>
             </div>
           </div>
         </div>
@@ -1245,7 +1250,9 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 title="فتح نظام تميز في تبويب جديد"
-                onclick="this.classList.add('is-clicked')"
+                onclick="clearTimeout(this._clickTimer); this.classList.add('is-clicked'); this._clickTimer = setTimeout(() => this.classList.remove('is-clicked'), 650);"
+                onmouseleave="clearTimeout(this._clickTimer); this.classList.remove('is-clicked');"
+                onblur="clearTimeout(this._clickTimer); this.classList.remove('is-clicked');"
               >
                 <svg class="demo-url-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                   stroke-width="2" aria-hidden="true">
@@ -1281,18 +1288,22 @@
       <!-- =========================================
            SLIDE 10: Thank You (شكرًا لكم)
            ========================================= -->
-      <section class="slide slide--cover" data-slide="10" data-title="شكرًا لكم">
+      <section class="slide slide--cover slide--ppt-dark slide--ppt-end" data-slide="10" data-dark="true"
+        data-title="شكرًا لكم">
+        <img class="ppt-bg-img" src="assets/ppt-end-bg.jpeg" alt="" aria-hidden="true" fetchpriority="low"
+          loading="lazy" width="1310" height="737" decoding="async" />
         <header class="slide-header">
-          <div class="sidf-brand">
-            <img class="custom-logo" src="assets/image.png" alt="صندوق التنمية الصناعية السعودي SIDF"
+          <div class="sidf-brand sidf-brand--white" aria-label="صندوق التنمية الصناعية السعودي SIDF">
+            <img class="custom-logo" src="assets/sidf-logo-white.png" width="270" height="152"
+              alt="صندوق التنمية الصناعية السعودي SIDF"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
             <div class="sidf-brand-svg">
               <div class="sidf-wordmark"><span class="sidf-wordmark-en">SIDF</span><span class="sidf-wordmark-ar">صندوق
                   التنمية الصناعية السعودي</span></div>
-              <svg width="34" height="34" viewBox="0 0 40 40" fill="none">
-                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#72a546" stroke-width="3.2"
+              <svg width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M14 6L26 6L33 18L26 30L14 30L7 18Z" stroke="#ffffff" stroke-width="3.2"
                   stroke-linejoin="round" />
-                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#72a546" stroke-width="2.6"
+                <path d="M18 11L29 11L35 22L29 33L18 33L12 22Z" stroke="#ffffff" stroke-width="2.6"
                   stroke-linejoin="round" opacity="0.88" />
               </svg>
             </div>
@@ -1300,7 +1311,7 @@
         </header>
 
         <div class="slide-body">
-          <div class="thanks-wrap">
+          <div class="thanks-wrap thanks-wrap--ppt">
             <h2 class="thanks-title">شكرًا لكم</h2>
             <div class="hero-accent-line" aria-hidden="true"></div>
 
@@ -1338,7 +1349,7 @@
               </div>
             </div>
 
-            <button class="btn-primary" onclick="goToSlide(1)">
+            <button class="btn-primary btn-ppt-primary" onclick="goToSlide(1)">
               <span>العودة إلى البداية</span>
             </button>
           </div>

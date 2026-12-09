@@ -313,6 +313,10 @@ html:active-view-transition-type(backward)::view-transition-new(slide-stage) {
   direction: ltr;
 }
 
+.deck.is-dark-slide .classification-tag {
+  color: rgba(255, 255, 255, 0.72);
+}
+
 /* ========================================== SECTION: Navigation ========================================== */
 
 /* =========================================
@@ -335,8 +339,10 @@ html:active-view-transition-type(backward)::view-transition-new(slide-stage) {
 }
 
 .deck.is-dark-slide .controls {
-  background: rgba(78, 78, 77, 0.92);
-  border-color: rgba(255, 255, 255, 0.22);
+  background: rgba(20, 32, 44, 0.86);
+  border-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   color: #ffffff;
 }
 
@@ -490,6 +496,78 @@ html:active-view-transition-type(backward)::view-transition-new(slide-stage) {
   opacity: 0.92;
   transform: translateY(-2px);
   box-shadow: 0 12px 26px rgba(114, 165, 70, 0.34);
+}
+
+/* =========================================
+   SLIDES 1 & 10: PowerPoint Dark Theme Overrides
+   ========================================= */
+.slide--ppt-dark {
+  background: #1b2838;
+  color: #ffffff;
+  border-inline-start: none;
+  overflow-x: hidden;
+}
+
+.slide > .ppt-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left center;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.slide--ppt-dark .sidf-brand--white img.custom-logo {
+  height: clamp(82px, 9.8vw, 136px);
+  width: auto;
+  margin-block: -28px;
+  margin-inline-start: -18px;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.25));
+}
+
+.slide--ppt-dark .sidf-brand--white .sidf-wordmark-en {
+  color: #ffffff;
+}
+
+.slide--ppt-dark .sidf-brand--white .sidf-wordmark-ar {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.hero-wrap--ppt {
+  align-items: flex-start;
+  text-align: right;
+  justify-content: center;
+}
+
+.hero-ppt-content {
+  width: min(560px, 50%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.hero-ppt-title {
+  font-size: clamp(2.15rem, 4.3vw, 3.85rem);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.25;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
+}
+
+.hero-ppt-subtitle {
+  font-size: clamp(1.35rem, 2.3vw, 2.15rem);
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.92);
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.btn-ppt-primary {
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32), 0 0 0 1px rgba(255, 255, 255, 0.16);
 }
 
 /* =========================================
@@ -2199,15 +2277,13 @@ progress.progress-ring {
 }
 
 .demo-url:active,
-.demo-url.is-clicked,
-.demo-url.is-clicked:hover,
-.demo-url.is-clicked:focus-visible {
+.demo-url.is-clicked {
   color: #2563eb;
   border-color: #2563eb;
 }
 
 .demo-url:active span,
-.demo-url.is-clicked:hover span {
+.demo-url.is-clicked span {
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-thickness: 2px;
@@ -2535,6 +2611,70 @@ progress.progress-ring {
   opacity: 1;
 }
 
+.thanks-wrap--ppt {
+  align-items: flex-start;
+  text-align: right;
+}
+
+.slide--ppt-end .thanks-title {
+  font-size: clamp(2.6rem, 5vw, 4.35rem);
+  color: #ffffff;
+  text-shadow: 0 4px 22px rgba(0, 0, 0, 0.28);
+}
+
+.slide--ppt-end .hero-accent-line {
+  margin-block: 4px 8px;
+}
+
+.slide--ppt-end .thanks-contact-card {
+  width: min(530px, 50%);
+  background: rgba(18, 29, 41, 0.74);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: inset 0 3px 0 #72a546, 0 16px 40px rgba(0, 0, 0, 0.32);
+}
+
+.slide--ppt-end .thanks-contact-icon {
+  background: rgba(114, 165, 70, 0.18);
+  border-color: rgba(114, 165, 70, 0.45);
+  color: #8ec95a;
+}
+
+.slide--ppt-end .thanks-contact-head h3 {
+  color: #ffffff;
+}
+
+.slide--ppt-end .thanks-contact-head p {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.slide--ppt-end .thanks-email-row {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(114, 165, 70, 0.42);
+}
+
+.slide--ppt-end .thanks-email-link {
+  color: #ffffff;
+}
+
+.slide--ppt-end .thanks-email-link:hover,
+.slide--ppt-end .thanks-email-link:focus-visible {
+  color: #9be062;
+}
+
+.slide--ppt-end .copy-button {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
+.slide--ppt-end .copy-button:hover {
+  background: rgba(114, 165, 70, 0.28);
+  border-color: #72a546;
+  color: #ffffff;
+}
+
 /* ========================================== SECTION: Modals ========================================== */
 
 /* =========================================
@@ -2683,6 +2823,22 @@ progress.progress-ring {
   }
   .hero-visual {
     display: none;
+  }
+  .slide--ppt-dark::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(16, 26, 36, 0.58) 0%, rgba(16, 26, 36, 0.72) 100%);
+    z-index: 1;
+    pointer-events: none;
+  }
+  .slide--ppt-dark > .slide-header,
+  .slide--ppt-dark > .slide-body {
+    z-index: 2;
+  }
+  .hero-ppt-content,
+  .slide--ppt-end .thanks-contact-card {
+    width: min(560px, 100%);
   }
   .objectives-grid {
     grid-template-columns: repeat(2, 1fr);
