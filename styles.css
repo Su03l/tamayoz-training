@@ -2159,7 +2159,8 @@ progress.progress-ring {
 .demo-dots span:nth-child(3) { background: #72a546; }
 
 .demo-url,
-.demo-url:link {
+.demo-url:link,
+.demo-url:visited {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -2170,7 +2171,7 @@ progress.progress-ring {
   padding: 6px 18px;
   font-size: 0.96rem;
   font-weight: 700;
-  color: #4e4e4d;
+  color: #000000;
   min-width: min(310px, 48vw);
   text-align: center;
   text-decoration: none;
@@ -2184,9 +2185,9 @@ progress.progress-ring {
 
 .demo-url:hover,
 .demo-url:focus-visible {
-  border-color: #72a546;
-  color: #72a546;
-  box-shadow: 0 4px 14px rgba(114, 165, 70, 0.16);
+  border-color: #000000;
+  color: #000000;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
   outline: none;
 }
 
@@ -2197,7 +2198,6 @@ progress.progress-ring {
   text-decoration-thickness: 2px;
 }
 
-.demo-url:visited,
 .demo-url:active,
 .demo-url.is-clicked,
 .demo-url.is-clicked:hover,
@@ -2219,18 +2219,17 @@ progress.progress-ring {
 }
 
 .demo-url-ext {
-  color: rgba(78, 78, 77, 0.55);
+  color: rgba(0, 0, 0, 0.55);
   flex-shrink: 0;
   transition: color 0.2s ease, transform 0.2s ease;
 }
 
 .demo-url:hover .demo-url-ext,
 .demo-url:focus-visible .demo-url-ext {
-  color: #72a546;
+  color: #000000;
   transform: translate(1px, -1px);
 }
 
-.demo-url:visited .demo-url-ext,
 .demo-url:active .demo-url-ext,
 .demo-url.is-clicked .demo-url-ext {
   color: #2563eb;
