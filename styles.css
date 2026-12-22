@@ -616,7 +616,7 @@ html:active-view-transition-type(backward)::view-transition-new(slide-stage) {
 }
 
 .agenda-link {
-  grid-column: span 3;
+  grid-column: span 4;
   display: block;
   height: 100%;
   text-decoration: none;
@@ -624,10 +624,6 @@ html:active-view-transition-type(backward)::view-transition-new(slide-stage) {
   border-radius: 20px;
   container-type: inline-size;
   outline: none;
-}
-
-.agenda-link:nth-child(n+5) {
-  grid-column: span 4;
 }
 
 .agenda-card {
@@ -847,7 +843,6 @@ html:active-view-transition-type(backward)::view-transition-new(slide-stage) {
 .slide.active .agenda-link:nth-child(4) { animation-delay: 0.22s; }
 .slide.active .agenda-link:nth-child(5) { animation-delay: 0.28s; }
 .slide.active .agenda-link:nth-child(6) { animation-delay: 0.34s; }
-.slide.active .agenda-link:nth-child(7) { animation-delay: 0.40s; }
 
 /* =========================================
    SLIDE 3: About Tamayoz (ما هو نظام تميز)
@@ -2008,193 +2003,6 @@ progress.progress-ring {
 }
 
 /* =========================================
-   SLIDE 7: Training Plan (خطة التدريب)
-   Responsive Table Guidance Compliant
-   ========================================= */
-.table-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: clamp(16px, 2.4vw, 30px);
-  box-shadow: var(--shadow-md);
-  width: 100%;
-}
-
-.table-wrapper {
-  overflow: auto;
-  max-inline-size: 100%;
-  max-block-size: min(480px, 65vh);
-  container-type: inline-size;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border);
-}
-
-.table-wrapper:focus-visible {
-  outline: 3px solid var(--sidf-green);
-  outline-offset: 2px;
-}
-
-.training-table {
-  width: 100%;
-  border-collapse: separate;
-  border-spacing: 0;
-  text-align: right;
-  --label-1: "الورشة";
-  --label-2: "اليوم";
-  --label-3: "التاريخ";
-  --label-4: "الوقت";
-  --label-5: "المكان";
-}
-
-.training-table caption {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-}
-
-.training-table thead {
-  position: sticky;
-  inset-block-start: 0;
-  z-index: 2;
-}
-
-.training-table thead th {
-  background: #4e4e4d;
-  color: #FFFFFF;
-  font-weight: 600;
-  font-size: 1rem;
-  padding: 18px 20px;
-  white-space: nowrap;
-}
-
-.training-table tbody th,
-.training-table tbody td {
-  padding: 22px 20px;
-  font-size: 1.02rem;
-  border-bottom: 1px solid var(--border);
-  background: #FFFFFF;
-  color: var(--ink-primary);
-}
-
-.training-table tbody tr:last-child th,
-.training-table tbody tr:last-child td {
-  border-bottom: none;
-}
-
-.training-table tbody th {
-  position: sticky;
-  inset-inline-start: 0;
-  z-index: 1;
-  font-weight: 700;
-  color: var(--sidf-green-deeper);
-  background: var(--sidf-green-soft);
-}
-
-.training-table tbody tr:hover td {
-  background: rgba(114, 165, 70, 0.05);
-}
-
-.loc-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: var(--sidf-green-light);
-  color: var(--sidf-green-deeper);
-  font-weight: 600;
-  font-size: 0.92rem;
-}
-
-@container (width < 640px) {
-  .training-table,
-  .training-table thead,
-  .training-table tbody,
-  .training-table tr,
-  .training-table th,
-  .training-table td {
-    display: block;
-  }
-
-  .training-table thead {
-    display: none;
-  }
-
-  .training-table tr {
-    margin-block-end: 14px;
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    overflow: hidden;
-  }
-
-  .training-table tbody th {
-    position: sticky;
-    inset-block-start: 0;
-    z-index: 2;
-    background: var(--sidf-green-light);
-    padding: 14px 16px;
-  }
-
-  .training-table tbody td {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-    padding: 12px 16px;
-  }
-
-  .training-table td:nth-child(2)::before { content: var(--label-2) ": "; font-weight: 700; color: var(--ink-muted); }
-  .training-table td:nth-child(3)::before { content: var(--label-3) ": "; font-weight: 700; color: var(--ink-muted); }
-  .training-table td:nth-child(4)::before { content: var(--label-4) ": "; font-weight: 700; color: var(--ink-muted); }
-  .training-table td:nth-child(5)::before { content: var(--label-5) ": "; font-weight: 700; color: var(--ink-muted); }
-}
-
-.training-note {
-  margin-top: 18px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 12px 16px;
-  border-radius: 12px;
-  background: rgba(114, 165, 70, 0.1);
-  border: 1px solid rgba(114, 165, 70, 0.35);
-  color: #4e4e4d;
-  font-size: 0.92rem;
-  font-weight: 500;
-  line-height: 1.65;
-}
-
-.training-note svg {
-  flex-shrink: 0;
-}
-
-.training-alert {
-  margin-top: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 13px 20px;
-  border-radius: 12px;
-  background: #4e4e4d;
-  border: 2px solid #72a546;
-  color: #ffffff;
-  font-size: clamp(0.95rem, 1.15vw, 1.06rem);
-  font-weight: 700;
-  text-align: center;
-  box-shadow: 0 8px 22px rgba(78, 78, 77, 0.16);
-}
-
-.training-alert-star {
-  color: #72a546;
-  font-size: 1.18rem;
-  line-height: 1;
-  flex-shrink: 0;
-}
-
-/* =========================================
    SLIDE 8: Live Demo (عرض مباشر لنظام تميز)
    ========================================= */
 .demo-browser {
@@ -2440,7 +2248,7 @@ progress.progress-ring {
 }
 
 /* =========================================
-   SLIDE 10: Thank You & Contact (شكرًا لكم)
+   SLIDE 9: Thank You & Contact (شكرًا لكم)
    ========================================= */
 .thanks-wrap {
   display: flex;
@@ -2824,12 +2632,8 @@ progress.progress-ring {
   .sf-step:last-child {
     grid-column: span 2;
   }
-  .agenda-link,
-  .agenda-link:nth-child(n+5) {
+  .agenda-link {
     grid-column: span 6;
-  }
-  .agenda-link:last-child {
-    grid-column: span 12;
   }
 }
 
@@ -2947,8 +2751,6 @@ progress.progress-ring {
       "s7";
   }
   .agenda-link,
-  .agenda-link:nth-child(n+5),
-  .agenda-link:last-child,
   .sf-step:last-child {
     grid-column: span 1;
   }

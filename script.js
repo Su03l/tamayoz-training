@@ -446,7 +446,7 @@ document.addEventListener('touchend', (e) => {
   else prevSlide();
 }, { passive: true });
 
-// Copy Contact Email (Slide 10)
+// Copy Contact Email (Slide 9)
 const copyTimers = new WeakMap();
 let lastCopyMessage = '';
 
